@@ -1,0 +1,30 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/webhooks/ingest"
+  to = "/.netlify/functions/ingest"
+  status = 200
+
+[[redirects]]
+  from = "/api/list-documents"
+  to = "/.netlify/functions/listDocuments"
+  status = 200
+
+[[redirects]]
+  from = "/api/get-document"
+  to = "/.netlify/functions/getDocument"
+  status = 200
+
+[[redirects]]
+  from = "/api/update-extraction"
+  to = "/.netlify/functions/updateExtraction"
+  status = 200
+
+# SPA fallback
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

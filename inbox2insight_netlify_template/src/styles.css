@@ -1,0 +1,34 @@
+
+:root { --bg:#0a0b0f; --panel:#121520; --muted:#7e88a3; --text:#e8ecf1; --accent:#8bd3ff; --good:#25d366; --warn:#ffcc00; --bad:#ff6b6b; }
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin:0; background: var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial; }
+a { color: var(--accent); text-decoration: none; }
+.app { display:flex; flex-direction:column; min-height:100%; }
+.topbar { position:sticky; top:0; z-index:20; display:flex; align-items:center; justify-content:space-between; padding: 10px 16px; background: linear-gradient(180deg, #0d0f15, #0a0b0f); border-bottom:1px solid #1b2030;}
+.brand { font-weight:700; letter-spacing:.3px; }
+.nav { display:flex; gap:12px; align-items:center;}
+.nav a { padding:6px 10px; border-radius:8px; color:#cfd7e6; }
+.nav a.active { background:#1a2234; color:white; }
+.nav .cta { border:1px solid #27324a; padding:6px 12px; border-radius:10px; }
+.container { width:min(1100px, 92%); margin: 18px auto; flex:1; }
+.panel { background: var(--panel); border:1px solid #1c2233; border-radius:14px; padding:16px; }
+.grid { display:grid; grid-template-columns: 1.2fr 1fr; gap:16px; }
+.h { font-size:20px; font-weight:700; margin:0 0 8px; }
+.sub { color: var(--muted); font-size: 13px; }
+.form { display:grid; gap:12px; }
+.row { display:flex; gap:12px; }
+.input, select, textarea { width:100%; background:#0e111a; border:1px solid #26324a; color:var(--text); border-radius:10px; padding:10px 12px; }
+.btn { background:#19314f; border:1px solid #27466d; color:#cfe8ff; padding:10px 14px; border-radius:10px; cursor:pointer; }
+.btn.secondary { background:#111625; border:1px solid #2a3652; color:#b8c5de; }
+.table { width:100%; border-collapse: collapse; font-size: 14px; }
+.table th, .table td { border-bottom:1px solid #232a3c; padding:10px 8px; text-align:left; }
+.status { font-weight:600; }
+.status.good { color: var(--good); }
+.status.follow { color: var(--warn); }
+.status.bad { color: var(--bad); }
+.kv { display:grid; grid-template-columns: 160px 1fr; gap:8px; }
+.foot { padding:18px; color:#8aa0c0; text-align:center; border-top:1px solid #101626; }
+.badge { font-size:12px; padding:4px 8px; border-radius:999px; border:1px solid #2a3652; background:#0f1524; color:#cde4ff;}
+.upload { border:1px dashed #2a3652; border-radius:12px; padding:16px; display:flex; gap:10px; align-items:center; justify-content:space-between;}
+small { color:var(--muted); }
